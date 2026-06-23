@@ -1,0 +1,172 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+  <!-- ===== COLOR TOKENS ===== -->
+  <!-- Primary: #5B2D8E (deep cooperative violet) -->
+  <!-- Accent:  #7C3AED (brighter violet for interactive) -->
+  <!-- Surface: #F7F5FB (warm lavender-white) -->
+  <!-- Card:    #FFFFFF -->
+  <!-- Text:    #1A1A2E -->
+  <!-- Muted:   #6B7280 -->
+  <!-- Success: #059669 -->
+  <!-- Border:  #E5E0F0 -->
+
+  <Style Selector="Window">
+    <Setter Property="Background" Value="#F7F5FB"/>
+    <Setter Property="FontFamily" Value="Inter,Segoe UI,Arial"/>
+  </Style>
+
+  <!-- Section label (DATOS DEL SOCIO, etc.) -->
+  <Style Selector="TextBlock.section-label">
+    <Setter Property="FontSize" Value="11"/>
+    <Setter Property="FontWeight" Value="Bold"/>
+    <Setter Property="Foreground" Value="#5B2D8E"/>
+    <Setter Property="LetterSpacing" Value="2"/>
+    <Setter Property="Margin" Value="0,0,0,12"/>
+  </Style>
+
+  <!-- Field label -->
+  <Style Selector="TextBlock.field-label">
+    <Setter Property="FontSize" Value="13"/>
+    <Setter Property="FontWeight" Value="Medium"/>
+    <Setter Property="Foreground" Value="#1A1A2E"/>
+    <Setter Property="Margin" Value="0,0,0,6"/>
+  </Style>
+
+  <!-- Card panel -->
+  <Style Selector="Border.card">
+    <Setter Property="Background" Value="#FFFFFF"/>
+    <Setter Property="CornerRadius" Value="12"/>
+    <Setter Property="Padding" Value="24"/>
+    <Setter Property="Margin" Value="0,0,0,16"/>
+    <Setter Property="BoxShadow" Value="0 1 4 0 #1A00000A"/>
+  </Style>
+
+  <!-- Standard text box -->
+  <Style Selector="TextBox.field">
+    <Setter Property="Height" Value="44"/>
+    <Setter Property="FontSize" Value="14"/>
+    <Setter Property="Padding" Value="12,0"/>
+    <Setter Property="CornerRadius" Value="8"/>
+    <Setter Property="BorderBrush" Value="#E5E0F0"/>
+    <Setter Property="BorderThickness" Value="1.5"/>
+    <Setter Property="Background" Value="#FFFFFF"/>
+    <Setter Property="Foreground" Value="#1A1A2E"/>
+  </Style>
+  <Style Selector="TextBox.field:focus">
+    <Setter Property="BorderBrush" Value="#7C3AED"/>
+  </Style>
+
+  <!-- Read-only field -->
+  <Style Selector="TextBox.field-readonly">
+    <Setter Property="Height" Value="44"/>
+    <Setter Property="FontSize" Value="14"/>
+    <Setter Property="Padding" Value="12,0"/>
+    <Setter Property="CornerRadius" Value="8"/>
+    <Setter Property="BorderBrush" Value="#E5E0F0"/>
+    <Setter Property="BorderThickness" Value="1.5"/>
+    <Setter Property="Background" Value="#F3F0F9"/>
+    <Setter Property="Foreground" Value="#6B7280"/>
+    <Setter Property="IsReadOnly" Value="True"/>
+  </Style>
+
+  <!-- ComboBox -->
+  <Style Selector="ComboBox.field">
+    <Setter Property="Height" Value="44"/>
+    <Setter Property="FontSize" Value="14"/>
+    <Setter Property="Padding" Value="12,0"/>
+    <Setter Property="CornerRadius" Value="8"/>
+    <Setter Property="BorderBrush" Value="#E5E0F0"/>
+    <Setter Property="BorderThickness" Value="1.5"/>
+    <Setter Property="Background" Value="#FFFFFF"/>
+    <Setter Property="HorizontalAlignment" Value="Stretch"/>
+  </Style>
+
+  <!-- Slider -->
+  <Style Selector="Slider">
+    <Setter Property="Foreground" Value="#7C3AED"/>
+  </Style>
+
+  <!-- CheckBox -->
+  <Style Selector="CheckBox">
+    <Setter Property="FontSize" Value="13.5"/>
+    <Setter Property="Foreground" Value="#1A1A2E"/>
+    <Setter Property="Margin" Value="0,4"/>
+  </Style>
+
+  <!-- MultiLine TextBox -->
+  <Style Selector="TextBox.notes">
+    <Setter Property="FontSize" Value="13.5"/>
+    <Setter Property="Padding" Value="12,10"/>
+    <Setter Property="CornerRadius" Value="8"/>
+    <Setter Property="BorderBrush" Value="#E5E0F0"/>
+    <Setter Property="BorderThickness" Value="1.5"/>
+    <Setter Property="Background" Value="#FFFFFF"/>
+    <Setter Property="Foreground" Value="#1A1A2E"/>
+    <Setter Property="MinHeight" Value="90"/>
+    <Setter Property="AcceptsReturn" Value="True"/>
+    <Setter Property="TextWrapping" Value="Wrap"/>
+  </Style>
+  <Style Selector="TextBox.notes:focus">
+    <Setter Property="BorderBrush" Value="#7C3AED"/>
+  </Style>
+
+  <!-- Primary button -->
+  <Style Selector="Button.primary">
+    <Setter Property="Background" Value="#7C3AED"/>
+    <Setter Property="Foreground" Value="White"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+    <Setter Property="FontSize" Value="14"/>
+    <Setter Property="Height" Value="44"/>
+    <Setter Property="Padding" Value="24,0"/>
+    <Setter Property="CornerRadius" Value="8"/>
+    <Setter Property="Cursor" Value="Hand"/>
+  </Style>
+  <Style Selector="Button.primary:pointerover /template/ ContentPresenter">
+    <Setter Property="Background" Value="#6D28D9"/>
+  </Style>
+
+  <!-- Secondary button -->
+  <Style Selector="Button.secondary">
+    <Setter Property="Background" Value="White"/>
+    <Setter Property="Foreground" Value="#1A1A2E"/>
+    <Setter Property="FontWeight" Value="Medium"/>
+    <Setter Property="FontSize" Value="14"/>
+    <Setter Property="Height" Value="44"/>
+    <Setter Property="Padding" Value="24,0"/>
+    <Setter Property="CornerRadius" Value="8"/>
+    <Setter Property="BorderBrush" Value="#E5E0F0"/>
+    <Setter Property="BorderThickness" Value="1.5"/>
+    <Setter Property="Cursor" Value="Hand"/>
+  </Style>
+
+  <!-- Ghost button (for file upload) -->
+  <Style Selector="Button.ghost">
+    <Setter Property="Background" Value="#F3F0F9"/>
+    <Setter Property="Foreground" Value="#5B2D8E"/>
+    <Setter Property="FontWeight" Value="Medium"/>
+    <Setter Property="FontSize" Value="13"/>
+    <Setter Property="Height" Value="40"/>
+    <Setter Property="Padding" Value="16,0"/>
+    <Setter Property="CornerRadius" Value="8"/>
+    <Setter Property="Cursor" Value="Hand"/>
+    <Setter Property="BorderBrush" Value="#C4B5FD"/>
+    <Setter Property="BorderThickness" Value="1.5"/>
+  </Style>
+
+  <!-- Quote banner -->
+  <Style Selector="Border.quote-banner">
+    <Setter Property="Background" Value="#5B2D8E"/>
+    <Setter Property="CornerRadius" Value="12"/>
+    <Setter Property="Padding" Value="24,20"/>
+    <Setter Property="Margin" Value="0,0,0,16"/>
+  </Style>
+
+  <!-- Toggle (override ToggleSwitch) -->
+  <Style Selector="ToggleSwitch">
+    <Setter Property="OnContent" Value=""/>
+    <Setter Property="OffContent" Value=""/>
+    <Setter Property="Foreground" Value="#1A1A2E"/>
+    <Setter Property="FontSize" Value="13.5"/>
+  </Style>
+</Styles>

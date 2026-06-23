@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\Downloads\\CoopAgroCredito\\CoopAgroCredito\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CoopAgroCredito\\CoopAgroCredito.csproj|c:\\users\\mineducyt\\downloads\\coopagrocredito\\coopagrocredito\\coopagrocredito\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CoopAgroCredito\\CoopAgroCredito.csproj|solutionrelative:coopagrocredito\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Downloads\\CoopAgroCredito\\CoopAgroCredito\\CoopAgroCredito\\App.axaml",
+              "RelativeDocumentMoniker": "CoopAgroCredito\\App.axaml",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Downloads\\CoopAgroCredito\\CoopAgroCredito\\CoopAgroCredito\\App.axaml",
+              "RelativeToolTip": "CoopAgroCredito\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-19T04:14:27.653Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
